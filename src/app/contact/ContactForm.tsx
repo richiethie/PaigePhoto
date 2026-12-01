@@ -42,8 +42,8 @@ export function ContactForm() {
         <h2 className="font-serif text-4xl">Thank you.</h2>
         <p className="mt-4 leading-7 text-stone-600">
           {inquiryEmail
-            ? "Your email app should open with this note. Paige replies within 24–48 hours."
-            : "This preview keeps your note on the page only. Instagram is the way to reach Paige until an email address is added to the form."}
+            ? "Your email app should open with this note. I do my best to respond within 24–48 hours."
+            : "This preview keeps your note on the page only. Instagram is the way to reach me until an email address is added to the form."}
         </p>
       </Reveal>
     );
@@ -106,7 +106,7 @@ export function ContactForm() {
       {inquiryEmail ? null : (
         <p className="text-sm leading-6 text-stone-500">
           The form is ready for an email address. Until then, Instagram is the
-          live way to reach Paige.
+          live way to reach me.
         </p>
       )}
     </form>

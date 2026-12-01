@@ -34,7 +34,7 @@ export default function Home() {
               key={copy}
               className="px-4 text-xs tracking-[0.28em] text-stone-500 uppercase"
             >
-              {"Families  ·  Couples  ·  Maternity  ·  Newborns  ·  Milestones  ·  Weddings  ·  ".repeat(
+              {"Families  ·  Couples  ·  Maternity  ·  Newborns  ·  Milestones  ·  Events  ·  Weddings  ·  ".repeat(
                 4,
               )}
             </p>
@@ -114,17 +114,18 @@ export default function Home() {
           </h2>
           <div className="mt-6 space-y-4 leading-7 text-stone-600">
             <p>
-              Photography is about more than taking beautiful pictures. It’s
-              about preserving the feeling of a moment. The quiet smiles, the
-              tiny details, the love, the laughter, and everything in between.
+              For me, photography is about more than taking beautiful pictures.
+              It’s about preserving the feeling of a moment. The quiet smiles,
+              the tiny details, the love, the laughter, and everything in
+              between.
             </p>
             <p>
-              The goal is images that feel natural, heartfelt, and timeless —
+              I want images that feel natural, heartfelt, and timeless —
               families, couples, milestones, and ordinary days that still look
               like you.
             </p>
             <p>
-              Every session is relaxed and centered on connection, so years
+              I keep every session relaxed and centered on connection, so years
               from now you can remember exactly how this season felt.
             </p>
           </div>
@@ -161,7 +162,7 @@ export default function Home() {
         </p>
         <h2 className="mt-3 font-serif text-5xl">Recent sessions</h2>
         <p className="mx-auto mt-4 max-w-xl leading-7 text-stone-600">
-          New photographs go up on Instagram between gallery updates.
+          I post new photographs on Instagram between gallery updates.
         </p>
         <a
           href={socials[0].href}
@@ -176,8 +177,8 @@ export default function Home() {
       <Reveal className="px-5 py-24 text-center sm:px-8">
         <h2 className="font-serif text-6xl">Let’s connect</h2>
         <p className="mx-auto mt-4 max-w-xl leading-7 text-stone-600">
-          Paige would love to hear what you’re hoping to remember. Availability,
-          pricing, and the shape of the session all start with a note.
+          I’d love to hear what you’re hoping to remember. Availability,
+          pricing, and how the session should feel all start with a note.
         </p>
         <Link
           href="/contact"

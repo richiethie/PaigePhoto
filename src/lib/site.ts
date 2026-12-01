@@ -63,7 +63,7 @@ export function pageShare(
 export function rootMetadata(): Metadata {
   const siteUrl = getSiteUrl();
   const description =
-    "Family, engagement, maternity, newborn, and wedding photographer in Plymouth, Sheboygan, Sheboygan Falls, Kohler, and Fond du Lac, Wisconsin. Studio rentals in downtown Plymouth.";
+    "Family, engagement, maternity, newborn, event, and wedding photographer in Plymouth, Sheboygan, Sheboygan Falls, Kohler, and Fond du Lac, Wisconsin. Studio rentals in downtown Plymouth.";
 
   return {
     ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
@@ -154,6 +154,7 @@ export function localBusinessJsonLd() {
       "Maternity photography",
       "Newborn lifestyle photography",
       "Wedding photography",
+      "Event photography",
       "Photography studio rental",
     ],
     hasOfferCatalog: {

@@ -35,13 +35,27 @@ export default function StudioPage() {
           <h1 className="mt-3 max-w-xl font-serif text-6xl leading-tight">
             A creative space in downtown Plymouth.
           </h1>
-          <p className="mt-6 max-w-xl leading-7 text-stone-600">
-            The studio at {business.studioStreet}, {business.studioCity}, is
-            open to photographers, content creators, and anyone who wants to
-            take their own photos. It is warm, light, and airy, with natural
-            light and a variety of backdrops, furniture, props, and seasonal
-            setups.
-          </p>
+          <div className="mt-6 max-w-xl space-y-4 leading-7 text-stone-600">
+            <p>
+              Welcome to my studio! Located in the heart of downtown Plymouth,
+              Wisconsin, this space was created to be a cozy, welcoming place
+              to get creative.
+            </p>
+            <p>
+              Whether you’re a photographer looking for a space to photograph
+              your clients, a content creator, or someone wanting to take their
+              own photos, the studio is available to rent!
+            </p>
+            <p>
+              The space features natural light, a variety of backdrops,
+              furniture, props, and seasonal setups to help bring your ideas to
+              life.
+            </p>
+            <p>You’re welcome to bring your own photographer, too!</p>
+            <p>
+              {business.studioStreet}, {business.studioCity}
+            </p>
+          </div>
           <Link
             href="/contact?topic=studio"
             className="mt-8 inline-block bg-stone-950 px-6 py-3 text-xs tracking-[0.2em] text-white uppercase"
@@ -128,7 +142,7 @@ export default function StudioPage() {
       <Reveal className="mx-auto mt-20 max-w-6xl border-t border-stone-300/80 pt-12">
         <h2 className="font-serif text-5xl">Interested in renting?</h2>
         <p className="mt-4 max-w-xl leading-7 text-stone-600">
-          Whether you want one visit or a membership, Paige can check
+          Whether you want one visit or a membership, I can check
           availability and answer questions by email.
         </p>
         <Link

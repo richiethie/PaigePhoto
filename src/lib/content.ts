@@ -74,18 +74,18 @@ export const studioRates = [
 export const studioMemberships = [
   {
     name: "Starter",
-    price: "$65/month",
+    price: "$69/month",
     detail: "3 hours of studio access per month",
   },
   {
     name: "Creator",
-    price: "$110/month",
-    detail: "6 hours of studio access per month, with extra hours at a discounted rate",
+    price: "$129/month",
+    detail: "6 hours of studio access per month, with additional hours at $20/hour",
   },
   {
     name: "Professional",
-    price: "$175/month",
-    detail: "10 hours of studio access per month, with extra hours at a discounted rate",
+    price: "$199/month",
+    detail: "10 hours of studio access per month, with additional hours at $18/hour",
   },
 ];
 
@@ -101,7 +101,7 @@ export const studioNotes = [
   "Monthly memberships require an initial two-month commitment.",
   "Membership hours can be split between bookings, with a one-hour minimum.",
   "Unused membership hours do not roll over to the next month.",
-  "Additional hours are $20 an hour for members.",
+  "Additional hours are $20 an hour on the Creator membership and $18 an hour on the Professional membership.",
   "All bookings depend on studio availability.",
   "Renters may bring their own clients, photographer, or creative team.",
   "The studio must be returned to its original condition after each rental.",
@@ -228,7 +228,7 @@ export const portfolio: PortfolioSection[] = [
   {
     id: "families",
     title: "Families",
-    text: "Households, fall minis, and the people you go home with.",
+    text: "Capturing the love, laughter, and little moments that make your family yours.",
     galleries: [
       {
         id: "jake-nicole",
@@ -393,7 +393,7 @@ export const portfolio: PortfolioSection[] = [
   {
     id: "portraits",
     title: "Portraits",
-    text: "Individual sessions and golden-hour portraits.",
+    text: "Natural, timeless portraits that capture your personality and let you be yourself.",
     galleries: [
       {
         id: "alex-flower-field",
@@ -511,7 +511,7 @@ export const highlights = [
   {
     number: "03",
     title: "Newborns",
-    text: "Lifestyle sessions with baby and family, at home or in the studio. Not a traditional posed newborn setup.",
+    text: "Lifestyle sessions with baby and family, at home or in the studio. In-home visits may include a travel fee.",
     href: "/services",
   },
   {
@@ -562,7 +562,7 @@ export const packages = [
   {
     name: "Family",
     summary:
-      "Outdoor, in-studio, or in-home. Extended family sessions start at $325, and larger families are priced by size.",
+      "I photograph families outdoors, in the studio, or in your home. Extended family sessions start at $325, and larger families are priced by size.",
     options: [
       { name: "30 minutes", price: "$175" },
       { name: "60 minutes", price: "$325" },
@@ -578,7 +578,7 @@ export const packages = [
   {
     name: "Couples & engagement",
     summary:
-      "An engagement session is 60–90 minutes, with two outfit changes and an outdoor location of your choice.",
+      "Engagement sessions are 60–90 minutes, with two outfit changes and an outdoor location of your choice.",
     options: [
       { name: "30-minute couples session", price: "$175" },
       { name: "60-minute couples session", price: "$325" },
@@ -593,7 +593,7 @@ export const packages = [
   },
   {
     name: "Maternity",
-    summary: "Available in the studio or outdoors.",
+    summary: "I photograph maternity sessions in the studio or outdoors.",
     options: [
       { name: "30 minutes", price: "$175" },
       { name: "60 minutes", price: "$325" },
@@ -607,12 +607,10 @@ export const packages = [
   {
     name: "Newborn",
     summary:
-      "Natural lifestyle newborn photography, focused on genuine moments with baby and family rather than traditional posed or swaddled setups.",
+      "The same price at home or in the studio. I photograph lifestyle sessions with baby and family, focused on genuine moments. In-home sessions may include a travel fee depending on the distance.",
     options: [
-      { name: "In-home, 30 minutes", price: "$175" },
-      { name: "In-home, 60 minutes", price: "$350" },
-      { name: "In-studio newborn and family, 30 minutes", price: "$165" },
-      { name: "In-studio newborn and family, 60 minutes", price: "$325" },
+      { name: "30 minutes", price: "$175" },
+      { name: "60 minutes", price: "$350" },
     ],
     photo: {
       id: "pkg-newborn",
@@ -636,7 +634,7 @@ export const packages = [
   },
   {
     name: "Weddings & elopements",
-    summary: "Packages start at $1,200. Paige will share the details and availability by email.",
+    summary: "Packages start at $1,200. I’ll share the details and availability by email.",
     options: [{ name: "Wedding and elopement packages", price: "From $1,200" }],
     photo: {
       id: "pkg-wedding",
@@ -646,9 +644,21 @@ export const packages = [
     },
   },
   {
+    name: "Event photography",
+    summary:
+      "From birthday parties and baby showers to graduation celebrations, bridal showers, and special gatherings, I’m here to capture the moments that make your event memorable. I’ll focus on the genuine smiles, little details, group photos, and candid moments so you can enjoy your celebration. Coverage is available by the hour and includes a private online gallery of professionally edited images. Have an event coming up? Let’s chat about the details!",
+    options: [{ name: "Hourly coverage", price: "From $225" }],
+    photo: {
+      id: "pkg-event",
+      alt: "A moment from a birthday session",
+      tone: "#d7c4b0",
+      src: "/photos/Vals3rdBirthday-0829.jpg",
+    },
+  },
+  {
     name: "Seasonal minis",
     summary:
-      "Limited mini sessions are announced through the year, and the price comes with each event.",
+      "I announce limited mini sessions through the year, and the price comes with each event.",
     options: [{ name: "Announced with each event", price: "Varies" }],
     photo: {
       id: "pkg-minis",
@@ -666,7 +676,7 @@ export const faqs = [
   {
     question: "Where can a session happen?",
     answer:
-      "Outdoor, in the Plymouth studio, or in your home. Paige photographs in Plymouth and the surrounding area, including Sheboygan, Sheboygan Falls, Kohler, and Fond du Lac.",
+      "Outdoors, in my Plymouth studio, or in your home. I photograph in Plymouth and the surrounding area, including Sheboygan, Sheboygan Falls, Kohler, and Fond du Lac.",
   },
   {
     question: "Do you travel for a session?",
@@ -675,11 +685,11 @@ export const faqs = [
   {
     question: "What kind of newborn sessions do you offer?",
     answer:
-      "Lifestyle sessions with baby and family. These are not traditional posed or swaddled newborn sessions.",
+      "I photograph lifestyle sessions with baby and family, at home or in the studio, for the same price. In-home sessions may include a travel fee depending on the distance.",
   },
   {
     question: "How do seasonal mini sessions work?",
     answer:
-      "Prices are announced with each event. Watch Instagram and Facebook for the next set of dates.",
+      "I announce the price with each event. Watch Instagram and Facebook for the next set of dates.",
   },
 ];

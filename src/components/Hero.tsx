@@ -46,11 +46,12 @@ export function Hero() {
             Plymouth, Wisconsin
           </p>
           <h1 className="mt-5 max-w-xl font-serif text-6xl leading-[0.9] sm:text-7xl lg:text-8xl">
-            Lasting memories, still close enough to feel.
+            The moments you never want to forget.
           </h1>
           <p className="mt-6 max-w-md text-lg leading-8 text-white/75">
-            Natural, warm, light and airy photographs of families, couples,
-            maternity, newborns, and milestones in Plymouth and nearby.
+            Warm, natural photography capturing families, couples, growing
+            bellies, new beginnings, and all the little moments in between.
+            Based in Plymouth, Wisconsin, and serving surrounding areas.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link

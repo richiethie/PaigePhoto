@@ -8,7 +8,7 @@ import { ContactForm } from "./ContactForm";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Email Paige Carey to book a session or ask about the Plymouth, Wisconsin studio.",
+    "Whether you’re ready to book a session, have a few questions, or want to rent the studio, I’d love to hear from you.",
 };
 
 export default function ContactPage() {
@@ -17,13 +17,20 @@ export default function ContactPage() {
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[0.8fr_1.1fr]">
         <Reveal>
           <p className="text-xs tracking-[0.28em] text-stone-500 uppercase">
-            Let’s begin your story together
+            Let’s make some memories
           </p>
           <h1 className="mt-3 font-serif text-6xl">Contact Paige</h1>
-          <p className="mt-6 leading-7 text-stone-600">
-            Tell Paige what you want to remember, or ask about a studio rental.
-            She replies by email, usually within 24–48 hours.
-          </p>
+          <div className="mt-6 space-y-4 leading-7 text-stone-600">
+            <p>
+              Whether you’re ready to book a session, have a few questions, or
+              are interested in renting the studio, I’d love to hear from you!
+            </p>
+            <p>
+              Feel free to reach out with whatever you have in mind, and we can
+              chat about the details.
+            </p>
+            <p>I do my best to respond to all inquiries within 24–48 hours.</p>
+          </div>
           <a
             href={`mailto:${inquiryEmail}`}
             className="mt-6 inline-block text-sm underline"

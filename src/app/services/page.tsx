@@ -7,7 +7,7 @@ import { pageShare } from "@/lib/site";
 
 const title = "Family, maternity, and newborn photographer in Plymouth, WI";
 const description =
-  "Family, engagement, maternity, newborn lifestyle, and wedding photography in Plymouth, Sheboygan, Sheboygan Falls, Kohler, and Fond du Lac, Wisconsin. Prices are listed for each session.";
+  "Family, engagement, maternity, newborn lifestyle, event, and wedding photography in Plymouth, Sheboygan, Sheboygan Falls, Kohler, and Fond du Lac, Wisconsin. Prices are listed for each session.";
 
 export const metadata: Metadata = {
   title,
@@ -46,7 +46,7 @@ export default function ServicesPage() {
           <p className="mt-6 max-w-xl leading-7 text-stone-600">
             Outdoor, in-studio, and in-home sessions in Plymouth and the
             surrounding area. Each price is listed with the session. Booking
-            starts with a note to Paige.
+            starts with a note to me.
           </p>
         </Reveal>
         <Reveal delay={90}>
@@ -94,15 +94,15 @@ export default function ServicesPage() {
       </section>
 
       <Reveal className="mx-auto mt-16 max-w-3xl px-5 sm:px-8">
-        <h2 className="font-serif text-4xl">Where Paige photographs</h2>
+        <h2 className="font-serif text-4xl">Where I photograph</h2>
         <div className="mt-4 space-y-4 leading-7 text-stone-600">
           <p>
-            Paige photographs families, couples, maternity, newborns, and
-            milestones in Plymouth, Sheboygan, Sheboygan Falls, Kohler, and
-            Fond du Lac, and in the communities around them. Sessions happen
-            outdoors, at your home, or in the studio at {business.studioStreet}{" "}
-            in downtown Plymouth. That same studio can be rented when she is
-            not photographing in it.
+            I photograph families, couples, maternity, newborns, and milestones
+            in Plymouth, Sheboygan, Sheboygan Falls, Kohler, and Fond du Lac,
+            and in the communities around them. Sessions happen outdoors, at
+            your home, or in my studio at {business.studioStreet} in downtown
+            Plymouth. That same studio can be rented when I’m not photographing
+            in it.
           </p>
           <p>{travelNote}</p>
         </div>
