@@ -6,7 +6,7 @@ import { portfolio } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Portfolio",
   description:
-    "Family, couples, wedding, children, and portrait photographs by Paige Carey in Plymouth, Wisconsin.",
+    "Family, maternity, newborn, senior, couples, wedding, children, and portrait photographs by Paige Rebbecca Photography in Plymouth, Wisconsin.",
 };
 
 export default function PortfolioPage() {
@@ -20,8 +20,8 @@ export default function PortfolioPage() {
           Portfolio
         </h1>
         <p className="mt-6 max-w-xl leading-7 text-stone-600">
-          Families, couples and weddings, children, and portraits. The
-          photographs live on this page.
+          Families, maternity, newborns, couples and weddings, children, seniors,
+          and portraits.
         </p>
       </Reveal>
 
@@ -47,13 +47,14 @@ export default function PortfolioPage() {
             <h2 className="font-serif text-5xl">{section.title}</h2>
             <p className="mt-3 max-w-xl text-stone-600">{section.text}</p>
           </Reveal>
-          <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {section.galleries.flatMap((gallery) => gallery.photos).map((photo, index) => (
               <Reveal key={photo.id} delay={(index % 3) * 80}>
                 <Photo
                   photo={photo}
                   labeled={false}
-                  className="aspect-[4/5] w-full"
+                  uncropped
+                  className="w-full"
                 />
               </Reveal>
             ))}

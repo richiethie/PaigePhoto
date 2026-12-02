@@ -34,7 +34,7 @@ export default function Home() {
               key={copy}
               className="px-4 text-xs tracking-[0.28em] text-stone-500 uppercase"
             >
-              {"Families  ·  Couples  ·  Maternity  ·  Newborns  ·  Milestones  ·  Events  ·  Weddings  ·  ".repeat(
+              {"Families  ·  Couples  ·  Maternity  ·  Newborns  ·  Seniors  ·  Milestones  ·  Events  ·  Weddings  ·  ".repeat(
                 4,
               )}
             </p>

@@ -297,6 +297,54 @@ export const portfolio: PortfolioSection[] = [
     ],
   },
   {
+    id: "maternity",
+    title: "Maternity",
+    text: "Growing bellies, close up and out in the open.",
+    galleries: [
+      {
+        id: "maternity-session",
+        title: "Maternity",
+        photo: {
+          id: "gallery-maternity",
+          alt: "A close portrait of a maternity session in a floral dress",
+          tone: "#c4a4a0",
+          src: "/photos/IMG_9505.jpeg",
+        },
+        photos: [
+          galleryPhoto("IMG_9505.jpeg", "Hands resting on a growing belly in a floral dress", 1320, 1970),
+          galleryPhoto("IMG_9516.jpeg", "An expecting couple sitting together in the beach grass", 1320, 866),
+          galleryPhoto("IMG_9517.jpeg", "An expecting couple holding hands on the beach", 1320, 886),
+          galleryPhoto("IMG_9518.jpeg", "An expecting couple walking along the shore", 1320, 869),
+        ],
+      },
+    ],
+  },
+  {
+    id: "newborns",
+    title: "Newborns",
+    text: "Quiet, close photographs of a brand-new baby.",
+    galleries: [
+      {
+        id: "newborn-session",
+        title: "Newborn",
+        photo: {
+          id: "gallery-newborn",
+          alt: "A newborn sleeping in a yellow bow",
+          tone: "#e4d5c5",
+          src: "/photos/IMG_9509.jpeg",
+        },
+        photos: [
+          galleryPhoto("IMG_9509.jpeg", "A newborn sleeping with her hands under her chin", 1320, 875),
+          galleryPhoto("IMG_9519.jpeg", "A close portrait of a newborn’s profile", 1320, 1975),
+          galleryPhoto("IMG_9508.jpeg", "A newborn’s hand and arm against a blanket", 1320, 1974),
+          galleryPhoto("IMG_9510.jpeg", "A newborn resting in a parent’s hands", 1320, 873),
+          galleryPhoto("IMG_9511.jpeg", "A newborn’s foot and fist held in adult hands", 1320, 869),
+          galleryPhoto("IMG_9512.jpeg", "A close portrait of a sleeping newborn", 1320, 866),
+        ],
+      },
+    ],
+  },
+  {
     id: "couples",
     title: "Couples & weddings",
     text: "Engagements, couples, and wedding days.",
@@ -386,6 +434,35 @@ export const portfolio: PortfolioSection[] = [
           galleryPhoto("Agirlandherhorse-9.jpg", "A photo from a girl and her horse", 1024, 683),
           galleryPhoto("Agirlandherhorse-35.jpg", "A photo from a girl and her horse", 1024, 683),
           galleryPhoto("Agirlandherhorse-44.jpg", "A photo from a girl and her horse", 1024, 683),
+        ],
+      },
+    ],
+  },
+  {
+    id: "seniors",
+    title: "Seniors",
+    text: "Senior portraits that feel like you, from one outfit to a few.",
+    galleries: [
+      {
+        id: "senior-portraits",
+        title: "Seniors",
+        photo: {
+          id: "gallery-senior",
+          alt: "A senior leaning against a birch tree",
+          tone: "#cbbba8",
+          src: "/photos/IMG_9520.jpeg",
+        },
+        photos: [
+          galleryPhoto("IMG_9520.jpeg", "A senior leaning against a birch tree", 1320, 1967),
+          galleryPhoto("IMG_9522.jpeg", "A senior looking back in a field", 1320, 1961),
+          galleryPhoto("IMG_9523.jpeg", "A senior sitting in the grass in a red dress", 1320, 865),
+          galleryPhoto("IMG_9524.jpeg", "A senior standing in a red dress at golden hour", 1320, 873),
+          galleryPhoto("IMG_9526.jpeg", "A senior standing on a grassy dune", 1320, 872),
+          galleryPhoto("IMG_9527.jpeg", "A senior balancing on driftwood at the beach", 1320, 866),
+          galleryPhoto("IMG_9528.jpeg", "A senior sitting on driftwood at sunset", 1320, 1970),
+          galleryPhoto("IMG_9529.jpeg", "A close senior portrait in the beach grass", 1320, 869),
+          galleryPhoto("IMG_9513.jpeg", "A senior holding a graduation tassel", 1320, 1954),
+          galleryPhoto("IMG_9515.jpeg", "A senior lying beside a fan of medals", 1320, 880),
         ],
       },
     ],
@@ -558,6 +635,50 @@ export const contactPhoto: PhotoSlot = {
   src: "/photos/mebrandong.jpg",
 };
 
+export const bumpToBaby = {
+  name: "Bump to Baby",
+  summary:
+    "These packages follow your family from the pregnancy announcement through the first year. I can customize a package to fit what you need.",
+  sessionsNote:
+    "All sessions are 60 minutes and include professionally edited images, private online galleries, high-resolution downloads, and print releases.",
+  retainer:
+    "A 50% non-refundable retainer is required at booking, with the remaining balance due seven days before the first session.",
+  packages: [
+    {
+      name: "The Beginning",
+      price: "$900",
+      savings: "Savings of $125",
+      includes: ["Pregnancy announcement", "Maternity", "Fresh 48"],
+    },
+    {
+      name: "Growing With You",
+      price: "$1,400",
+      savings: "Savings of $275",
+      includes: [
+        "Pregnancy announcement",
+        "Maternity",
+        "Fresh 48",
+        "6-month milestone",
+        "1-year milestone",
+      ],
+    },
+    {
+      name: "Every Little Moment",
+      price: "$1,850",
+      savings: "Savings of $475",
+      includes: [
+        "Pregnancy announcement",
+        "Maternity",
+        "Fresh 48",
+        "3-month milestone",
+        "6-month milestone",
+        "9-month milestone",
+        "1-year milestone",
+      ],
+    },
+  ],
+};
+
 export const packages = [
   {
     name: "Family",
@@ -600,8 +721,9 @@ export const packages = [
     ],
     photo: {
       id: "pkg-maternity",
-      alt: "Maternity session",
+      alt: "Hands resting on a growing belly",
       tone: "#c4a4a0",
+      src: "/photos/IMG_9505.jpeg",
     },
   },
   {
@@ -614,8 +736,9 @@ export const packages = [
     ],
     photo: {
       id: "pkg-newborn",
-      alt: "Newborn session",
+      alt: "A newborn sleeping with her hands under her chin",
       tone: "#e4d5c5",
+      src: "/photos/IMG_9509.jpeg",
     },
   },
   {
@@ -630,6 +753,24 @@ export const packages = [
       alt: "A child with a birthday cake on the beach",
       tone: "#d7c4b0",
       src: "/photos/Vals3rdBirthday-0669.jpg",
+    },
+  },
+  {
+    name: "Seniors",
+    summary: "Additional outfits are $25 each.",
+    options: [
+      { name: "Senior Mini, 30-minute session", price: "$275" },
+      { name: "Senior Classic, 1-hour session, 2 outfits", price: "$325" },
+      {
+        name: "Senior Deluxe, 1.5-hour session, 2 locations, 3 outfits",
+        price: "$400",
+      },
+    ],
+    photo: {
+      id: "pkg-senior",
+      alt: "A senior leaning against a birch tree",
+      tone: "#cbbba8",
+      src: "/photos/IMG_9520.jpeg",
     },
   },
   {

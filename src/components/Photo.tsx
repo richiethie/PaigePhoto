@@ -2,19 +2,40 @@ import Image from "next/image";
 import type { PhotoSlot } from "@/lib/content";
 
 type PhotoProps = {
-  photo: PhotoSlot;
+  photo: PhotoSlot & { width?: number; height?: number };
   className?: string;
   labeled?: boolean;
+  /** Show the whole frame. Used on the portfolio, where a fixed crop was cutting photos off. */
+  uncropped?: boolean;
 };
 
-export function Photo({ photo, className = "", labeled = true }: PhotoProps) {
+export function Photo({
+  photo,
+  className = "",
+  labeled = true,
+  uncropped = false,
+}: PhotoProps) {
+  const natural =
+    uncropped && photo.src && photo.width && photo.height
+      ? { width: photo.width, height: photo.height }
+      : null;
+
   return (
     <div
       data-photo={photo.id}
-      className={`relative overflow-hidden ${className}`}
+      className={`${natural ? "" : "relative overflow-hidden"} ${className}`}
       style={photo.src ? undefined : { backgroundColor: photo.tone }}
     >
-      {photo.src ? (
+      {photo.src && natural ? (
+        <Image
+          src={photo.src}
+          alt={photo.alt}
+          width={natural.width}
+          height={natural.height}
+          className="h-auto w-full"
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+        />
+      ) : photo.src ? (
         <Image
           src={photo.src}
           alt={photo.alt}

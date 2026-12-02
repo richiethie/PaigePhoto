@@ -2,7 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Photo } from "@/components/Photo";
 import { Reveal } from "@/components/Reveal";
-import { business, faqs, packages, servicesPhoto, travelNote } from "@/lib/content";
+import {
+  bumpToBaby,
+  business,
+  faqs,
+  packages,
+  servicesPhoto,
+  travelNote,
+} from "@/lib/content";
 import { pageShare } from "@/lib/site";
 
 const title = "Family, maternity, and newborn photographer in Plymouth, WI";
@@ -28,7 +35,49 @@ const serviceFaqs = {
   })),
 };
 
+function ServiceRows({
+  items,
+  startIndex = 0,
+}: {
+  items: typeof packages;
+  startIndex?: number;
+}) {
+  return items.map((item, index) => (
+    <Reveal
+      key={item.name}
+      delay={((startIndex + index) % 2) * 60}
+      className="grid gap-8 py-12 md:grid-cols-[220px_1fr] md:items-start"
+    >
+      <Photo photo={item.photo} labeled={false} className="aspect-[4/5] w-full" />
+      <div>
+        <h2 className="font-serif text-4xl">{item.name}</h2>
+        <p className="mt-4 max-w-2xl leading-7 text-stone-600">{item.summary}</p>
+        <ul className="mt-5 divide-y divide-stone-300/80 border-y border-stone-300/80">
+          {item.options.map((option) => (
+            <li
+              key={option.name}
+              className="grid gap-1 py-3 sm:grid-cols-[1fr_auto] sm:items-baseline"
+            >
+              <p>{option.name}</p>
+              <p className="text-sm tracking-[0.16em] uppercase">{option.price}</p>
+            </li>
+          ))}
+        </ul>
+        <Link
+          href="/contact"
+          className="mt-6 inline-block text-xs tracking-[0.2em] uppercase underline"
+        >
+          Book a session
+        </Link>
+      </div>
+    </Reveal>
+  ));
+}
+
 export default function ServicesPage() {
+  const newbornAt = packages.findIndex((item) => item.name === "Newborn");
+  const leadingPackages = packages.slice(0, newbornAt + 1);
+  const followingPackages = packages.slice(newbornAt + 1);
   return (
     <main className="pt-28 pb-20">
       <script
@@ -56,40 +105,40 @@ export default function ServicesPage() {
 
       <section className="mx-auto mt-16 max-w-6xl px-5 sm:px-8">
         <div className="divide-y divide-stone-300/80 border-y border-stone-300/80">
-          {packages.map((item, index) => (
-            <Reveal
-              key={item.name}
-              delay={(index % 2) * 60}
-              className="grid gap-8 py-12 md:grid-cols-[220px_1fr] md:items-start"
+          <ServiceRows items={leadingPackages} />
+          <Reveal className="py-12">
+            <h2 className="font-serif text-4xl">{bumpToBaby.name}</h2>
+            <p className="mt-4 max-w-2xl leading-7 text-stone-600">
+              {bumpToBaby.summary}
+            </p>
+            <div className="mt-8 grid gap-4 md:grid-cols-3">
+              {bumpToBaby.packages.map((plan) => (
+                <div key={plan.name} className="border border-stone-300/80 p-6">
+                  <h3 className="font-serif text-3xl">{plan.name}</h3>
+                  <p className="mt-3 text-sm tracking-[0.16em] uppercase">
+                    {plan.price}
+                  </p>
+                  <ul className="mt-4 space-y-2 leading-7 text-stone-600">
+                    {plan.includes.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                  <p className="mt-4 text-sm text-stone-500">{plan.savings}</p>
+                </div>
+              ))}
+            </div>
+            <div className="mt-6 max-w-2xl space-y-4 leading-7 text-stone-600">
+              <p>{bumpToBaby.sessionsNote}</p>
+              <p>{bumpToBaby.retainer}</p>
+            </div>
+            <Link
+              href="/contact"
+              className="mt-6 inline-block text-xs tracking-[0.2em] uppercase underline"
             >
-              <Photo photo={item.photo} labeled={false} className="aspect-[4/5] w-full" />
-              <div>
-                <h2 className="font-serif text-4xl">{item.name}</h2>
-                <p className="mt-4 max-w-2xl leading-7 text-stone-600">
-                  {item.summary}
-                </p>
-                <ul className="mt-5 divide-y divide-stone-300/80 border-y border-stone-300/80">
-                  {item.options.map((option) => (
-                    <li
-                      key={option.name}
-                      className="grid gap-1 py-3 sm:grid-cols-[1fr_auto] sm:items-baseline"
-                    >
-                      <p>{option.name}</p>
-                      <p className="text-sm tracking-[0.16em] uppercase">
-                        {option.price}
-                      </p>
-                    </li>
-                  ))}
-                </ul>
-                <Link
-                  href="/contact"
-                  className="mt-6 inline-block text-xs tracking-[0.2em] uppercase underline"
-                >
-                  Book a session
-                </Link>
-              </div>
-            </Reveal>
-          ))}
+              Book a session
+            </Link>
+          </Reveal>
+          <ServiceRows items={followingPackages} startIndex={leadingPackages.length} />
         </div>
       </section>
 

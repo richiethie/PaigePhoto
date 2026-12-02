@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import {
   business,
   inquiryEmail,
+  bumpToBaby,
   packages,
   socials,
   studioMemberships,
@@ -91,12 +92,12 @@ export function rootMetadata(): Metadata {
 }
 
 function pricedOffer(name: string, price: string, detail: string) {
-  const exact = price.match(/^\$(\d+)$/);
+  const exact = price.match(/^\$(\d{1,3}(?:,\d{3})*)$/);
   return {
     "@type": "Offer",
     name,
     priceCurrency: "USD",
-    ...(exact ? { price: exact[1] } : {}),
+    ...(exact ? { price: exact[1].replaceAll(",", "") } : {}),
     description: exact ? detail : `${detail} ${price}`.trim(),
     itemOffered: {
       "@type": "Service",
@@ -115,6 +116,13 @@ export function localBusinessJsonLd() {
         option.price,
         item.summary,
       ),
+    ),
+  );
+  const bumpOffers = bumpToBaby.packages.map((plan) =>
+    pricedOffer(
+      `${bumpToBaby.name}: ${plan.name}`,
+      plan.price,
+      `${plan.includes.join(", ")}. ${plan.savings}. ${bumpToBaby.sessionsNote} ${bumpToBaby.retainer}`,
     ),
   );
   const studioOffers = [
@@ -153,6 +161,8 @@ export function localBusinessJsonLd() {
       "Engagement photography",
       "Maternity photography",
       "Newborn lifestyle photography",
+      "Senior photography",
+      "Bump to Baby packages",
       "Wedding photography",
       "Event photography",
       "Photography studio rental",
@@ -160,7 +170,7 @@ export function localBusinessJsonLd() {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: "Sessions and studio rental",
-      itemListElement: [...sessionOffers, ...studioOffers],
+      itemListElement: [...sessionOffers, ...bumpOffers, ...studioOffers],
     },
     sameAs: socials.map((item) => item.href),
   };
