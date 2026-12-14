@@ -638,7 +638,7 @@ export const contactPhoto: PhotoSlot = {
 export const bumpToBaby = {
   name: "Bump to Baby",
   summary:
-    "These packages follow your family from the pregnancy announcement through the first year. I can customize a package to fit what you need.",
+    "These packages follow your family from the pregnancy announcement through the first year, or start once your baby is here. I can customize a package to fit what you need.",
   sessionsNote:
     "All sessions are 60 minutes and include professionally edited images, private online galleries, high-resolution downloads, and print releases.",
   retainer:
@@ -674,6 +674,28 @@ export const bumpToBaby = {
         "6-month milestone",
         "9-month milestone",
         "1-year milestone",
+      ],
+    },
+    {
+      name: "Baby’s First Year",
+      price: "$850",
+      savings: "Savings of $175",
+      includes: [
+        "Lifestyle newborn session",
+        "6-month milestone",
+        "First birthday session",
+      ],
+    },
+    {
+      name: "Watch Me Grow",
+      price: "$1,350",
+      savings: "Savings of $325",
+      includes: [
+        "Lifestyle newborn session",
+        "3-month milestone",
+        "6-month milestone",
+        "9-month milestone",
+        "First birthday session",
       ],
     },
   ],
