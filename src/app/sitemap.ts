@@ -9,6 +9,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return ["/", ...nav.map((item) => item.href)].map((path) => ({
     url: `${siteUrl}${path === "/" ? "" : path}`,
     changeFrequency: path === "/" ? "weekly" : "monthly",
-    priority: path === "/" ? 1 : path === "/services" || path === "/studio" ? 0.8 : 0.6,
+    priority:
+      path === "/"
+        ? 1
+        : path === "/services" || path === "/studio" || path === "/weddings"
+          ? 0.8
+          : 0.6,
   }));
 }

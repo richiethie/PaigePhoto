@@ -20,7 +20,7 @@ export default function PortfolioPage() {
           Portfolio
         </h1>
         <p className="mt-6 max-w-xl leading-7 text-stone-600">
-          Families, maternity, newborns, couples and weddings, children, seniors,
+          Families, maternity, newborns, couples, weddings, children, seniors,
           and portraits.
         </p>
       </Reveal>
@@ -45,7 +45,9 @@ export default function PortfolioPage() {
         >
           <Reveal>
             <h2 className="font-serif text-5xl">{section.title}</h2>
-            <p className="mt-3 max-w-xl text-stone-600">{section.text}</p>
+            {section.text ? (
+              <p className="mt-3 max-w-xl text-stone-600">{section.text}</p>
+            ) : null}
           </Reveal>
           <div className="mt-8 grid items-start gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {section.galleries.flatMap((gallery) => gallery.photos).map((photo, index) => (

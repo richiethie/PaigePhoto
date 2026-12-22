@@ -44,6 +44,7 @@ export const nav = [
   { href: "/portfolio", label: "Portfolio" },
   { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
+  { href: "/weddings", label: "Weddings" },
   { href: "/studio", label: "Studio" },
   { href: "/contact", label: "Contact" },
 ];
@@ -220,7 +221,7 @@ function galleryPhoto(
 export type PortfolioSection = {
   id: string;
   title: string;
-  text: string;
+  text?: string;
   galleries: Gallery[];
 };
 
@@ -299,7 +300,6 @@ export const portfolio: PortfolioSection[] = [
   {
     id: "maternity",
     title: "Maternity",
-    text: "Growing bellies, close up and out in the open.",
     galleries: [
       {
         id: "maternity-session",
@@ -322,7 +322,6 @@ export const portfolio: PortfolioSection[] = [
   {
     id: "newborns",
     title: "Newborns",
-    text: "Quiet, close photographs of a brand-new baby.",
     galleries: [
       {
         id: "newborn-session",
@@ -346,8 +345,8 @@ export const portfolio: PortfolioSection[] = [
   },
   {
     id: "couples",
-    title: "Couples & weddings",
-    text: "Engagements, couples, and wedding days.",
+    title: "Couples",
+    text: "Engagements and couples.",
     galleries: [
       {
         id: "pricilla-michael",
@@ -372,6 +371,12 @@ export const portfolio: PortfolioSection[] = [
           galleryPhoto("Pricilla&Michael-118.jpg", "A photo from Pricilla and Michael’s session", 1024, 683),
         ],
       },
+    ],
+  },
+  {
+    id: "weddings",
+    title: "Weddings",
+    galleries: [
       {
         id: "jarod-kat",
         title: "Jarod & Kat",
@@ -701,6 +706,19 @@ export const bumpToBaby = {
   ],
 };
 
+export const wedding = {
+  name: "Weddings & elopements",
+  price: "From $1,200",
+  summary:
+    "I photograph weddings and elopements. Packages start at $1,200. Write to me and I’ll share the details and availability.",
+  photo: {
+    id: "pkg-wedding",
+    alt: "A couple kissing under a wedding veil",
+    tone: "#8d735f",
+    src: "/photos/Jarod&Kat-5470.jpg",
+  },
+};
+
 export const packages = [
   {
     name: "Family",
@@ -805,6 +823,8 @@ export const packages = [
       tone: "#8d735f",
       src: "/photos/Jarod&Kat-5470.jpg",
     },
+    moreHref: "/weddings",
+    moreLabel: "More info",
   },
   {
     name: "Event photography",

@@ -63,12 +63,22 @@ function ServiceRows({
             </li>
           ))}
         </ul>
-        <Link
-          href="/contact"
-          className="mt-6 inline-block text-xs tracking-[0.2em] uppercase underline"
-        >
-          Book a session
-        </Link>
+        <div className="mt-6 flex flex-wrap gap-6">
+          <Link
+            href="/contact"
+            className="inline-block text-xs tracking-[0.2em] uppercase underline"
+          >
+            Book a session
+          </Link>
+          {"moreHref" in item && item.moreHref ? (
+            <Link
+              href={item.moreHref}
+              className="inline-block text-xs tracking-[0.2em] uppercase underline"
+            >
+              {item.moreLabel ?? "More info"} →
+            </Link>
+          ) : null}
+        </div>
       </div>
     </Reveal>
   ));
